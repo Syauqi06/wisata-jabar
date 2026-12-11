@@ -24,6 +24,14 @@ flutter pub get
 flutter run -d chrome
 ```
 
+## Pindah ke perangkat baru
+
+Clone repository, pasang Flutter SDK, lalu jalankan `flutter doctor` dan
+`flutter pub get`. Untuk menjalankan versi web, gunakan `flutter run -d chrome`.
+Untuk Android, siapkan Android SDK dan lisensinya, lalu gunakan `flutter run`.
+Gradle wrapper Android disimpan di repository; cache, hasil build, dan
+`android/local.properties` tetap diabaikan karena dibuat ulang sesuai perangkat.
+
 URL MockAPI sudah diatur sebagai default dan telah diisi data contoh: 5 kategori
 serta 10 destinasi wisata alam Jawa Barat. Tambahkan atau kelola data melalui
 tab Kategori dan tombol Tambah wisata. Untuk menggunakan project lain, berikan
